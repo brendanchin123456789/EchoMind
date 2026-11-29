@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# EchoMind runtime data - accounts, transcripts, history, model weights
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets / local configuration
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+*.log
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local visual verification profiles and reports
+.taste-skill/
+
+# Older development UI screenshots
+assets/screenshots/
